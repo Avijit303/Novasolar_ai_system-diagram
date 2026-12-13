@@ -4,8 +4,8 @@
 
 ### Interactive AI Pipeline Diagram for Solar Energy Forecasting & IoT
 
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-View_Diagram-FFD700?style=for-the-badge)](https://191avi.github.io/novasolar-ai-system-diagram-/)
-[![NovaSolar AI](https://img.shields.io/badge/Main_Project-NovaSolar_AI-00FFFF?style=for-the-badge&logo=github)](https://github.com/191Avi/Novasolar_ai)
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-View_Diagram-FFD700?style=for-the-badge)](https://Avijit303.github.io/novasolar-ai-system-diagram-/)
+[![NovaSolar AI](https://img.shields.io/badge/Main_Project-NovaSolar_AI-00FFFF?style=for-the-badge&logo=github)](https://github.com/Avijit303/Novasolar_ai)
 [![License](https://img.shields.io/badge/License-MIT-00FF41?style=for-the-badge)](LICENSE)
 
 </div>
@@ -22,7 +22,7 @@ This repository contains an **interactive system architecture diagram** for the 
 >
 > ## 🔴 Live Diagram
 >
-> 👉 **[Open Interactive Diagram](https://191avi.github.io/novasolar-ai-system-diagram-/)**
+> 👉 **[Open Interactive Diagram](https://Avijit303.github.io/novasolar-ai-system-diagram-/)**
 >
 > The diagram is built as a standalone HTML page with animated nodes, live data tickers, Chart.js visualizations, and a full modal system for exploring each pipeline component.
 >
@@ -85,7 +85,7 @@ This repository contains an **interactive system architecture diagram** for the 
 > ## 🚀 Usage
 >
 > ### View Online
-> Simply open the **[Live Demo](https://191avi.github.io/novasolar-ai-system-diagram-/)** — no installation required.
+> Simply open the **[Live Demo](https://Avijit303.github.io/novasolar-ai-system-diagram-/)** — no installation required.
 >
 > ### Run Locally
 > ```bash
@@ -99,15 +99,15 @@ This repository contains an **interactive system architecture diagram** for the 
 >
 > ## 🔗 Related
 >
-> - 🌞 **[NovaSolar AI Main Project](https://github.com/191Avi/Novasolar_ai)** — the full LSTM solar forecasting platform
-> - - 🌐 **[Live App](https://191avi.github.io/Novasolar_ai/)** — NovaSolar AI web interface
->   - - 👤 **[Profile](https://github.com/191Avi)** — Avijit Saha Apu
+> - 🌞 **[NovaSolar AI Main Project](https://github.com/Avijit303/Novasolar_ai)** — the full LSTM solar forecasting platform
+> - - 🌐 **[Live App](https://Avijit303.github.io/Novasolar_ai/)** — NovaSolar AI web interface
+>   - - 👤 **[Profile](https://github.com/Avijit303)** — Avijit Saha Apu
 >    
 >     - ---
 >
 > <div align="center">
 
-**Built with ☀️ by [Avijit Saha Apu](https://github.com/191Avi)**
+**Built with ☀️ by [Avijit Saha Apu](https://github.com/Avijit303)**
 
 *AI Developer · Founder · Renewable Energy Innovator*
 
